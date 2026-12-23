@@ -2,8 +2,7 @@ import { Logo } from '../components/Logo'
 import varaLogo from '../assets/vara-logo.png'
 
 const WHATSAPP_HREF = 'https://wa.me/919481976321'
-const VARA_INSTAGRAM_HREF =
-  'https://www.instagram.com/vara.labs?stkn=OHJkNWVxZjUzdDRq&utm_source=qr'
+const VARA_SITE_HREF = 'https://www.varalabs.in/'
 
 export default function Footer() {
   return (
@@ -55,19 +54,14 @@ export default function Footer() {
       <div className="shell footer-bottom">
         <Logo />
         <a
-          href={VARA_INSTAGRAM_HREF}
+          href={VARA_SITE_HREF}
           className="footer-vara"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="VARA on Instagram"
+          aria-label="Website by Vara"
         >
-          <img
-            src={varaLogo}
-            alt="VARA Labs circular logo mark"
-            className="footer-vara-mark"
-            width="48"
-            height="48"
-          />
+          <img src={varaLogo} alt="" className="footer-vara-mark" width="48" height="48" />
+          <span>Website by Vara</span>
         </a>
         <p>© {new Date().getFullYear()} Kushal Estate Stay</p>
       </div>

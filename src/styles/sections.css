@@ -2054,23 +2054,17 @@
 
 .footer-vara {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  line-height: 0;
-  border-radius: 50%;
-  overflow: hidden;
-  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
-  border: 1px solid rgba(215, 224, 217, 0.18);
+  gap: 0.4rem;
   opacity: 1 !important;
   text-decoration: none !important;
   transition: filter 0.2s ease, transform 0.2s ease;
 }
 
 .footer-vara:hover {
-  opacity: 1 !important;
   filter: brightness(1.06);
   transform: translateY(-1px);
-  text-decoration: none !important;
 }
 
 .footer-vara:focus-visible {
@@ -2085,6 +2079,8 @@
   border-radius: 50%;
   object-fit: cover;
   object-position: center;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(215, 224, 217, 0.18);
 }
 
 .whatsapp-fab {

@@ -3208,6 +3208,12 @@
     margin-right: auto;
   }
 
+  /* Terms sit on the true page centre, clear of the rail on both sides */
+  .shell.policies-inner {
+    width: min(100% - 2.5rem - 2 * var(--rail-width), var(--max-width));
+    margin-inline: auto;
+  }
+
   .nav-inner,
   .hero-content,
   .gallery-head {
